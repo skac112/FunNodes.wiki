@@ -10,6 +10,14 @@ A FunNode (fn) is a fundamental concept in a library. It is abstractly treated s
 
 ## Composing
 
-FunNodes can be composed to build more complex
+FunNodes can be composed to build more complex FunNodes. Probably the simplest form of composition is sequencing:
+
+fn = fn1 -> fn2
+
+Of course, the library would be rather useless if it enabled only such simple composition. Many more can be created and they generally use a concept of selective application.
+
+## Selective application
+
+... to be completed.
 
 
