@@ -28,11 +28,25 @@ f = f1 + f2
 2. Subtraction (-):
 f = f1 - f2
 
-The operations are internal in the sense that any flux can be placed as an operand and a result will also be flux. Definition of these operation for concrete fluxes is delegated to implicitly used FluxManager trait implementation which define method for + and -.
+The operations are internal in the sense that any flux can be placed as an operand and a result will also be flux. Definition of these operations is delegated to implicitly used FluxManager trait implementation which define methods for + and -.
+
+## Flux relations
+
+To be able to properly define node and node composition functionality, we should define some axioms the fluxes have obey to, but before we do this we have to define some useful notions of relation between fluxes. So:
+
+1. Conveying - flux f1 is conveyed in flux f2, which is described by:
+
+f1 <= f2
+
+when f2 - f1 + f1 = f2
+
+We can also say that f2 conveys f1.
+
+2. Separation 
 
 ## Flux axioms
 
-To be able to properly define node and node composition functionality, we should define some axioms the fluxes have obey to. They are:
+There are following axioms fluxes have to obey:
 
 1. Addition is associative:
 (f1 + f2) + f3 = f1 + (f2 + f3) = f1 + f2 + f3
@@ -42,8 +56,13 @@ To be able to properly define node and node composition functionality, we should
 f1 + f2 >= f1
 f1 + f2 >= f2
 
-3. 
+3. Subtraction can't "grow" flux:
+f1 - f2 <= f1
 
+4. There exists a unique empty flux e with properties:
+e + f = f
+f + e = f
+f - e = f
 
 
 
