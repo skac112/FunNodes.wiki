@@ -73,6 +73,10 @@ f - f = e
 
 which hold for every flux f.
 
+5. Non-strict conveying uniqueness:
+
+If f1 <= f2 and f2 >= f1 than f1 = f2
+
 
 
 
