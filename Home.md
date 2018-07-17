@@ -20,7 +20,7 @@ Selective application is an operation of taking a "part" of a data flux and perf
 
 ## Flux
 
-Flux is a data which "flows" through nodes - it gets to input and is returned modified on output. We don't assume any concrete structure of flux and put as little assumption as possible to define node functionality and composition rules. We define two binary, internal operations on fluxes:
+Flux is a data which "flows" through nodes - it comes to input and is returned modified on output. We don't assume any concrete structure of flux and put as little assumption as possible to define node functionality and composition rules. We define two binary, internal operations on fluxes:
 
 1. Addition (+):
 f = f1 + f2
