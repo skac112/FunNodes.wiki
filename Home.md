@@ -49,6 +49,7 @@ We can also say that f2 conveys f1.
 There are following axioms fluxes have to obey:
 
 1. Addition is associative:
+
 (f1 + f2) + f3 = f1 + (f2 + f3) = f1 + f2 + f3
 
 2. Addition can't "shrink" flux:
@@ -57,6 +58,7 @@ f1 + f2 >= f1
 f1 + f2 >= f2
 
 3. Subtraction can't "grow" flux:
+
 f1 - f2 <= f1
 
 4. There exists a unique empty flux e with properties:
