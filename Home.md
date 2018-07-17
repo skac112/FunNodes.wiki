@@ -63,8 +63,14 @@ f1 - f2 <= f1
 
 4. There exists a unique empty flux e with properties:
 e + f = f
+
 f + e = f
+
 f - e = f
+
+f - f = e
+
+which hold for every flux f.
 
 
 
