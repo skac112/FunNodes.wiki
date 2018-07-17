@@ -20,7 +20,7 @@ Selective application is an operation of taking a "part" of a data flux and perf
 
 ## Flux
 
-Flux is a data which "flows" through nodes - it gets to input and is returned modified on output. To be able to define various ways of node composition, we define two operations on flux:
+Flux is a data which "flows" through nodes - it gets to input and is returned modified on output. We don't assume any concrete structure of flux and put as little assumption as possible to define node functionality and composition rules. We define two binary, internal operations on fluxes:
 
 1. Addition (+):
 f = f1 + f2
@@ -28,6 +28,21 @@ f = f1 + f2
 2. Subtraction (-):
 f = f1 - f2
 
+The operations are internal in the sense that any flux can be placed as an operand and a result will also be flux. Definition of these operation for concrete fluxes is delegated to implicitly used FluxManager trait implementation which define method for + and -.
+
+## Flux axioms
+
+To be able to properly define node and node composition functionality, we should define some axioms the fluxes have obey to. They are:
+
+1. Addition is associative:
+(f1 + f2) + f3 = f1 + (f2 + f3) = f1 + f2 + f3
+
+2. Addition can't "shrink" flux:
+
+f1 + f2 >= f1
+f1 + f2 >= f2
+
+3. 
 
 
 
