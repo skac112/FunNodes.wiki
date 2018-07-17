@@ -46,6 +46,7 @@ We can also say that f2 conveys f1.
 Fluxes are separated when:
 
 f1 + f2 - f2 = f1
+
 f2 + f1 - f1 = f2
 
 ## Flux axioms
