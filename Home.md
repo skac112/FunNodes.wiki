@@ -16,8 +16,20 @@ Of course, the library would be rather useless if it enabled only such simple co
 
 ## Selective application
 
-Selective application is an operation of taking a "part" of a data flux and performing a node operation on. Later, so called merging can be done (more later on this topic).
+Selective application is an operation of taking a "part" of a data flux and performing a node operation on. Later, so called merging can be done (more later on this topic). To describe this in detail, we have to mention about flux and operations upon it.
 
-... to be completed.
+## Flux
+
+Flux is a data which "flows" through nodes - it gets to input and is returned modified on output. To be able to define various ways of node composition, we define two operations on flux:
+
+1. Addition (+):
+f = f1 + f2
+
+2. Subtraction (-):
+f = f1 - f2
+
+
+
+
 
 
