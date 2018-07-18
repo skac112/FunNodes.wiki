@@ -1,22 +1,15 @@
 # FunNodes
 
-FunNodes is a library for... managing FunNodes. FunNode (or fn) is a node which processes some data. Library enables to compose such nodes in more complex ones.
+FunNodes is a library for... managing FunNodes. FunNode (or fn) is a node which processes some data, named flux and a result is also a flux. Library enables to compose such nodes in more complex ones.
 
 ## FunNode
 
-A FunNode (fn) is a fundamental concept in the library. It is abstractly treated single-argument function which gets some input "flux" of data as an argument and returns some "flux": F -> F.
-
-## Composing
-
+A FunNode (fn) is a fundamental concept in the library. It is single-argument function which gets some input "flux" of data as an argument and returns some "flux": F -> F. 
 FunNodes can be composed to build more complex FunNodes. Probably the simplest form of composition is sequencing:
 
 fn = fn1 -> fn2
 
-Of course, the library would be rather useless if it enabled only such simple composition. Many more can be created and they generally use a concept of selective application.
-
-## Selective application
-
-Selective application is an operation of taking a "part" of a data flux and performing a node operation on. Later, so called merging can be done (more later on this topic). To describe this in detail, we have to mention about flux and operations upon it.
+Of course, the library would be rather useless if it enabled only such simple composition. Many more can be created using a concept of selective application described later.
 
 ## Flux
 
@@ -81,6 +74,24 @@ which hold for every flux f.
 5. Non-strict conveying uniqueness:
 
 If f1 <= f2 and f2 >= f1 than f1 = f2
+
+## Selective application
+
+Selective application is an operation of taking a "part" of a data flux and performing a node operation upon it:
+
+fo = n(l(fi))
+
+where fi is an input flux, fo is output flux and l() is a filter node which is used to take a part of input flux to apply it to node. Filter node should behave in "natural" way and only possibly "shrink" flux:
+
+l(f) <= f
+
+## Node composition
+
+Using a selective application, nodes can be composed in various ways.
+
+
+
+
 
 
 
