@@ -4,7 +4,7 @@ FunNodes is a library for... managing FunNodes. FunNode (or fn) is a one-argumen
 
 ## FunNode
 
-A FunNode (fn) is a most important concept in the library. It is a ome-argument function which gets some input "flux" of data as an argument and returns some "flux": F -> F. 
+A FunNode (fn) is a "building block" in a library. It is a one-argument function which gets some input "flux" of data as an argument and returns some "flux": F -> F. 
 FunNodes can be composed to build more complex FunNodes. Probably the simplest form of composition is sequencing:
 
 fn = fn1(fn2)
