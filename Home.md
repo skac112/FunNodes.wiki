@@ -1,6 +1,6 @@
 # FunNodes
 
-FunNodes is a library for... managing FunNodes. FunNode (or fn) is a node which processes some data, named flux and a result is also a flux. Library enables to compose such nodes in more complex ones.
+FunNodes is a library for... managing FunNodes. FunNode (or fn) is a one-argument function. It's input argument is named flux and a result is also a flux. Library enables to compose such nodes in more complex ones.
 
 ## FunNode
 
