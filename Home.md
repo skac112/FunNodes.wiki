@@ -14,7 +14,22 @@ Of course, the library would be rather useless if it enabled only such simple co
 
 ## Flux
 
-Flux is a data which "flows" through nodes - it comes to input and is returned modified on output. We don't assume any concrete structure of flux and put as little assumption as possible to define node functionality and composition rules. We define two binary, internal operations on fluxes:
+Flux is a data which "flows" through nodes - it comes to input and is returned modified on output. We don't assume concrete structure of flux, but whatever it is it must obey some axioms to made it possible to define node functionality and composition rules. 
+
+### Splitting and merging
+
+The defining principle of a flux is its ability to be split and merged. This enables nodes to take "a part" of a flux, process it making some new flux and merge it back to rest of the flux. Or two nodes can split flux between them and process their parts independently and then merge. There are many other possibilities.
+
+### Inclusion
+
+There is an inclusion relation defined for fluxes. It is a transitive, antisimmetric (except for equality) relation which can hold between two fluxes - one flux is included in the other. Flux is always included in itself. 
+
+### Empty flux
+
+
+
+
+We define two binary, internal operations on fluxes:
 
 1. Addition (+):
 f = f1 + f2
