@@ -1,3 +1,5 @@
+## _WARNING: Work in progress_
+
 # FunNodes
 
 FunNodes is a library for... managing FunNodes. FunNode (or fn) is a one-argument function. It's input argument is named flux and a result is also a flux. Library enables to model domain-specific functions as nodes and compose nodes in more complex ones, which allows to transfer a task of orchestrating domain-specific functions to a task of composing nodes. That way, many patterns concerning connecting functions and preparing "flux" of data can be used out of the box.
@@ -23,9 +25,11 @@ The defining principle of a flux is its ability to be split and merged. This ena
 ### Inclusion
 
 There is an inclusion relation defined for fluxes. It is a transitive, antisimmetric (except for equality) relation which can hold between two fluxes - one flux is included in the other. Flux is always included in itself. 
+Based on this we can define some other useful notions and relations:
 
 ### Empty flux
 
+There is unique empty flux. It is included in every flux. No other flux is included in it.
 
 
 
