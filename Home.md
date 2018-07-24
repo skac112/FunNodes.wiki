@@ -1,6 +1,7 @@
 # FunNodes
 
 FunNodes is a library for... managing FunNodes. FunNode (or fn) is a one-argument function. It's input argument is named flux and a result is also a flux. Library enables to model domain-specific functions as nodes and compose nodes in more complex ones, which allows to transfer a task of orchestrating domain-specific functions to a task of composing nodes. That way, many patterns concerning connecting functions and preparing "flux" of data can be used out of the box.
+FunNodes is useful in applications where data being processed can be split and merged in some general way described later.
 
 ## FunNode
 
