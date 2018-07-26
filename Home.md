@@ -24,76 +24,32 @@ The defining principle of a flux is its ability to be split and merged. This ena
 
 ### Inclusion
 
-There is an inclusion relation defined for fluxes. It is a transitive, antisimmetric (except for equality) relation which can hold between two fluxes - one flux is included in the other. Flux is always included in itself. 
-Based on this we can define some other useful notions and relations:
+There is an inclusion relation defined for fluxes. We say that flux f1 is included in flux f2 or that f2 includes f1. f1 is that a subflux of f2 - its overflux. We write:
+
+f1 <= f2
+
+It is equivalent to:
+
+f2 >= f1
+
+When f1 <= and f1 <> f2 (fluxes are not equal), the inclusion is proper and f1 is a proper subflux of f2 - its proper overlux. We write:
+
+f1 < f2
+
+Inclusion is domain-specific, the only requirement is that it obeys following properties:
+
+1. It is transitive - if f1 <= f2 and f2 <= f3 then f1 <= f3.
+2. It is antisimmetric - if f1 <= f2 and f2 <= f1 then f1 = f2.
+3. It is reflexive: f = f.
 
 ### Empty flux
 
 There is unique empty flux. It is included in every flux. No other flux is included in it.
 
+### Split and merge
 
+Flux can be splitted - making 2 or more subfluxes. Fluxes can be also merged - producing an overflux of each source fluxes. 
 
-We define two binary, internal operations on fluxes:
-
-1. Addition (+):
-f = f1 + f2
-
-2. Subtraction (-):
-f = f1 - f2
-
-The operations are internal in the sense that any flux can be placed as an operand and a result will also be flux. Definition of these operations is delegated to implicitly used FluxManager trait implementation which define methods for + and -.
-
-## Flux relations
-
-To be able to properly define node and node composition functionality, we should define some axioms the fluxes have obey to, but before we do this we have to define some useful notions of relation between fluxes. So:
-
-1. Conveying - flux f1 is conveyed in flux f2, which is described by:
-
-f1 <= f2
-
-when f2 - f1 + f1 = f2
-
-We can also say that f2 conveys f1.
-
-2. Separation 
-Fluxes are separated when:
-
-f1 + f2 - f2 = f1
-
-f2 + f1 - f1 = f2
-
-## Flux axioms
-
-There are following axioms fluxes have to obey:
-
-1. Addition is associative:
-
-(f1 + f2) + f3 = f1 + (f2 + f3) = f1 + f2 + f3
-
-2. Addition can't "shrink" flux:
-
-f1 + f2 >= f1
-f1 + f2 >= f2
-
-3. Subtraction can't "grow" flux:
-
-f1 - f2 <= f1
-
-4. There exists a unique empty flux e with properties:
-
-e + f = f
-
-f + e = f
-
-f - e = f
-
-f - f = e
-
-which hold for every flux f.
-
-5. Non-strict conveying uniqueness:
-
-If f1 <= f2 and f2 >= f1 than f1 = f2
 
 ## Selective application
 
