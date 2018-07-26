@@ -24,7 +24,7 @@ The defining principle of a flux is its ability to be split and merged. This ena
 
 ### Inclusion
 
-There is an inclusion relation defined for fluxes. We say that flux f1 is included in flux f2 or that f2 includes f1. f1 is that a subflux of f2 - its overflux. We write:
+There is an inclusion relation defined for fluxes. We say that flux f1 is included in flux f2 or that f2 includes f1. f1 is then a subflux of f2 - its overflux. We write:
 
 f1 <= f2
 
